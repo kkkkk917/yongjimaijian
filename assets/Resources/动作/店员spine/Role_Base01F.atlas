@@ -1,0 +1,286 @@
+
+Role_Base01F.png
+size: 1000,1000
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+20241223-162335
+  rotate: false
+  xy: 549, 116
+  size: 174, 99
+  orig: 174, 99
+  offset: 0, 0
+  index: -1
+Arm
+  rotate: true
+  xy: 549, 391
+  size: 2, 1
+  orig: 64, 64
+  offset: 31, 31
+  index: -1
+Shoes
+  rotate: true
+  xy: 549, 391
+  size: 2, 1
+  orig: 64, 64
+  offset: 31, 31
+  index: -1
+B_Body
+  rotate: false
+  xy: 552, 447
+  size: 240, 236
+  orig: 240, 236
+  offset: 0, 0
+  index: -1
+B_Body_Line
+  rotate: true
+  xy: 282, 395
+  size: 272, 268
+  orig: 272, 268
+  offset: 0, 0
+  index: -1
+B_Hand_L
+  rotate: true
+  xy: 549, 217
+  size: 113, 203
+  orig: 113, 203
+  offset: 0, 0
+  index: -1
+B_Hand_R
+  rotate: true
+  xy: 794, 567
+  size: 116, 204
+  orig: 116, 204
+  offset: 0, 0
+  index: -1
+B_Head
+  rotate: false
+  xy: 2, 2
+  size: 314, 313
+  orig: 314, 313
+  offset: 0, 0
+  index: -1
+B_Leg_R
+  rotate: true
+  xy: 524, 23
+  size: 91, 101
+  orig: 91, 101
+  offset: 0, 0
+  index: -1
+B_Leg_R_Line
+  rotate: true
+  xy: 725, 91
+  size: 123, 133
+  orig: 123, 133
+  offset: 0, 0
+  index: -1
+DZ_Brow
+  rotate: true
+  xy: 948, 820
+  size: 85, 43
+  orig: 85, 43
+  offset: 0, 0
+  index: -1
+DZ_Hand_L
+  rotate: true
+  xy: 794, 449
+  size: 116, 204
+  orig: 116, 204
+  offset: 0, 0
+  index: -1
+DZ_Head
+  rotate: false
+  xy: 2, 669
+  size: 314, 329
+  orig: 314, 329
+  offset: 0, 0
+  index: -1
+Equip
+  rotate: false
+  xy: 549, 384
+  size: 1, 1
+  orig: 128, 128
+  offset: 63, 66
+  index: -1
+Wrap
+  rotate: false
+  xy: 549, 384
+  size: 1, 1
+  orig: 128, 128
+  offset: 63, 66
+  index: -1
+F_Brow
+  rotate: false
+  xy: 460, 2
+  size: 58, 16
+  orig: 58, 16
+  offset: 0, 0
+  index: -1
+F_Eye
+  rotate: false
+  xy: 959, 266
+  size: 39, 63
+  orig: 39, 63
+  offset: 0, 0
+  index: -1
+Helmet
+  rotate: false
+  xy: 549, 387
+  size: 1, 2
+  orig: 128, 128
+  offset: 64, 66
+  index: -1
+Suit
+  rotate: false
+  xy: 549, 387
+  size: 1, 2
+  orig: 128, 128
+  offset: 64, 66
+  index: -1
+M_Brow
+  rotate: true
+  xy: 967, 189
+  size: 75, 31
+  orig: 75, 31
+  offset: 0, 0
+  index: -1
+M_Eye
+  rotate: false
+  xy: 282, 341
+  size: 33, 52
+  orig: 33, 52
+  offset: 0, 0
+  index: -1
+NH_Body
+  rotate: false
+  xy: 318, 202
+  size: 229, 191
+  orig: 229, 191
+  offset: 0, 0
+  index: -1
+NH_Eye
+  rotate: true
+  xy: 948, 766
+  size: 52, 41
+  orig: 52, 41
+  offset: 0, 0
+  index: -1
+NH_Eye2
+  rotate: true
+  xy: 627, 23
+  size: 35, 38
+  orig: 35, 39
+  offset: 0, 0
+  index: -1
+NH_Head
+  rotate: true
+  xy: 2, 317
+  size: 350, 278
+  orig: 350, 278
+  offset: 0, 0
+  index: -1
+NH_Leg_R
+  rotate: false
+  xy: 860, 101
+  size: 105, 113
+  orig: 105, 113
+  offset: 0, 0
+  index: -1
+W_Hand_L
+  rotate: true
+  xy: 552, 332
+  size: 113, 204
+  orig: 113, 204
+  offset: 0, 0
+  index: -1
+W_Hand_R
+  rotate: true
+  xy: 794, 331
+  size: 116, 204
+  orig: 116, 204
+  offset: 0, 0
+  index: -1
+W_Head
+  rotate: false
+  xy: 318, 685
+  size: 313, 313
+  orig: 313, 313
+  offset: 0, 0
+  index: -1
+Weapon
+  rotate: false
+  xy: 318, 681
+  size: 2, 2
+  orig: 200, 200
+  offset: 97, 86
+  index: -1
+Y_Hand_L
+  rotate: true
+  xy: 754, 216
+  size: 113, 203
+  orig: 113, 203
+  offset: 0, 0
+  index: -1
+Y_Hand_R
+  rotate: true
+  xy: 318, 84
+  size: 116, 203
+  orig: 116, 203
+  offset: 0, 0
+  index: -1
+Y_Head
+  rotate: false
+  xy: 633, 685
+  size: 313, 313
+  orig: 313, 313
+  offset: 0, 0
+  index: -1
+hamer
+  rotate: false
+  xy: 627, 60
+  size: 67, 54
+  orig: 200, 200
+  offset: 47, 72
+  index: -1
+yuanpian
+  rotate: false
+  xy: 460, 20
+  size: 62, 62
+  orig: 63, 63
+  offset: 0, 1
+  index: -1
+zmz
+  rotate: false
+  xy: 948, 718
+  size: 41, 46
+  orig: 63, 63
+  offset: 12, 9
+  index: -1
+店主衣服
+  rotate: false
+  xy: 318, 18
+  size: 69, 64
+  orig: 128, 128
+  offset: 28, 32
+  index: -1
+店长头盔
+  rotate: true
+  xy: 948, 907
+  size: 91, 48
+  orig: 128, 128
+  offset: 22, 66
+  index: -1
+店长衣服
+  rotate: false
+  xy: 389, 18
+  size: 69, 64
+  orig: 128, 128
+  offset: 27, 33
+  index: -1
+店长鞋子
+  rotate: false
+  xy: 967, 153
+  size: 31, 34
+  orig: 64, 64
+  offset: 16, 17
+  index: -1

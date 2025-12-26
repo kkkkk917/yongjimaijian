@@ -1,0 +1,173 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "RoleIdle",
+    "_objFlags": 0,
+    "__editorExtras__": {
+      "embeddedPlayerGroups": []
+    },
+    "_native": "",
+    "sample": 60,
+    "speed": 1,
+    "wrapMode": 1,
+    "enableTrsBlending": false,
+    "_duration": 0.9833333333333333,
+    "_hash": 500763545,
+    "_tracks": [
+      {
+        "__id__": 1
+      }
+    ],
+    "_exoticAnimation": null,
+    "_events": [],
+    "_embeddedPlayers": [],
+    "_additiveSettings": {
+      "__id__": 6
+    },
+    "_auxiliaryCurveEntries": []
+  },
+  {
+    "__type__": "cc.animation.ObjectTrack",
+    "_binding": {
+      "__type__": "cc.animation.TrackBinding",
+      "path": {
+        "__id__": 2
+      },
+      "proxy": null
+    },
+    "_channel": {
+      "__id__": 4
+    }
+  },
+  {
+    "__type__": "cc.animation.TrackPath",
+    "_paths": [
+      {
+        "__id__": 3
+      },
+      "spriteFrame"
+    ]
+  },
+  {
+    "__type__": "cc.animation.ComponentPath",
+    "component": "cc.Sprite"
+  },
+  {
+    "__type__": "cc.animation.Channel",
+    "_curve": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.ObjectCurve",
+    "_times": [
+      0.016666666666666666,
+      0.06666666666666667,
+      0.11666666666666667,
+      0.16666666666666666,
+      0.21666666666666667,
+      0.26666666666666666,
+      0.31666666666666665,
+      0.36666666666666664,
+      0.4166666666666667,
+      0.4666666666666667,
+      0.5166666666666667,
+      0.5666666666666667,
+      0.6166666666666667,
+      0.6666666666666666,
+      0.7166666666666667,
+      0.7666666666666667,
+      0.8166666666666667,
+      0.8666666666666667,
+      0.9166666666666666,
+      0.9666666666666667
+    ],
+    "_values": [
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@86671",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@25478",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@2c967",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@1d610",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@8a92b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@38efc",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@7b3fa",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@95e3d",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@33f7e",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@30288",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@7975a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@259cc",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@57563",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@54be6",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@5d39b",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@a5a50",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@cd823",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@8590e",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@08f15",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "83caefed-2e51-4453-bc82-8bee67220eb5@fc165",
+        "__expectedType__": "cc.SpriteFrame"
+      }
+    ]
+  },
+  {
+    "__type__": "cc.AnimationClipAdditiveSettings",
+    "enabled": false,
+    "refClip": null
+  }
+]

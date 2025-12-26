@@ -1,0 +1,27 @@
+
+shou.png
+size: 672,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangquan
+  rotate: false
+  xy: 0, 28
+  size: 244, 248
+  orig: 244, 248
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: false
+  xy: 246, 0
+  size: 212, 276
+  orig: 212, 276
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 460, 9
+  size: 212, 267
+  orig: 212, 267
+  offset: 0, 0
+  index: -1

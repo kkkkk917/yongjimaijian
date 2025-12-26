@@ -1,0 +1,40 @@
+shouqian.png
+size: 183,99
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang_1
+  rotate: false
+  xy: 2, 2
+  size: 95, 95
+  orig: 95, 95
+  offset: 0, 0
+  index: -1
+guang_bai
+  rotate: false
+  xy: 99, 45
+  size: 52, 52
+  orig: 52, 52
+  offset: 0, 0
+  index: -1
+liang_ban
+  rotate: false
+  xy: 153, 69
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+liang_quan
+  rotate: false
+  xy: 153, 39
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+shengqian1
+  rotate: false
+  xy: 99, 11
+  size: 31, 32
+  orig: 37, 38
+  offset: 3, 3
+  index: -1

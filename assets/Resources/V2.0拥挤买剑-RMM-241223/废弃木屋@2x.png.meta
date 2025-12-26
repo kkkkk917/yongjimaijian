@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "abbf1fb5-ad2b-4330-91c6-dcf360530d0b",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "abbf1fb5-ad2b-4330-91c6-dcf360530d0b@6c48a",
+      "displayName": "废弃木屋@2x",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "abbf1fb5-ad2b-4330-91c6-dcf360530d0b",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "abbf1fb5-ad2b-4330-91c6-dcf360530d0b@f9941",
+      "displayName": "废弃木屋@2x",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 0,
+        "offsetY": 0,
+        "trimX": 2,
+        "trimY": 2,
+        "width": 704,
+        "height": 646,
+        "rawWidth": 708,
+        "rawHeight": 650,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -352,
+            -323,
+            0,
+            352,
+            -323,
+            0,
+            -352,
+            323,
+            0,
+            352,
+            323,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            2,
+            648,
+            706,
+            648,
+            2,
+            2,
+            706,
+            2
+          ],
+          "nuv": [
+            0.002824858757062147,
+            0.003076923076923077,
+            0.9971751412429378,
+            0.003076923076923077,
+            0.002824858757062147,
+            0.9969230769230769,
+            0.9971751412429378,
+            0.9969230769230769
+          ],
+          "minPos": [
+            -352,
+            -323,
+            0
+          ],
+          "maxPos": [
+            352,
+            323,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "abbf1fb5-ad2b-4330-91c6-dcf360530d0b@6c48a",
+        "atlasUuid": "",
+        "trimType": "auto"
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false,
+    "redirect": "abbf1fb5-ad2b-4330-91c6-dcf360530d0b@6c48a"
+  }
+}

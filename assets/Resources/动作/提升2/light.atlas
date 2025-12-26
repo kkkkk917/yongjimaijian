@@ -1,0 +1,159 @@
+light.png
+size: 1137,1137
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_00000
+  rotate: false
+  xy: 2, 793
+  size: 185, 342
+  orig: 300, 400
+  offset: 66, 0
+  index: -1
+1_00001
+  rotate: false
+  xy: 2, 449
+  size: 177, 342
+  orig: 300, 400
+  offset: 66, 0
+  index: -1
+1_00002
+  rotate: false
+  xy: 189, 793
+  size: 171, 342
+  orig: 300, 400
+  offset: 66, 0
+  index: -1
+1_00003
+  rotate: false
+  xy: 2, 105
+  size: 171, 342
+  orig: 300, 400
+  offset: 66, 0
+  index: -1
+1_00004
+  rotate: false
+  xy: 181, 452
+  size: 171, 339
+  orig: 300, 400
+  offset: 66, 3
+  index: -1
+1_00005
+  rotate: false
+  xy: 362, 818
+  size: 171, 317
+  orig: 300, 400
+  offset: 66, 25
+  index: -1
+1_00006
+  rotate: false
+  xy: 535, 819
+  size: 171, 316
+  orig: 300, 400
+  offset: 66, 26
+  index: -1
+1_00007
+  rotate: false
+  xy: 708, 821
+  size: 171, 314
+  orig: 300, 400
+  offset: 66, 27
+  index: -1
+1_00008
+  rotate: false
+  xy: 881, 823
+  size: 171, 312
+  orig: 300, 400
+  offset: 66, 29
+  index: -1
+1_00009
+  rotate: false
+  xy: 354, 481
+  size: 171, 310
+  orig: 300, 400
+  offset: 66, 31
+  index: -1
+1_00010
+  rotate: false
+  xy: 175, 160
+  size: 171, 287
+  orig: 300, 400
+  offset: 66, 48
+  index: -1
+1_00011
+  rotate: false
+  xy: 348, 167
+  size: 171, 283
+  orig: 300, 400
+  offset: 66, 52
+  index: -1
+1_00012
+  rotate: false
+  xy: 527, 537
+  size: 171, 279
+  orig: 300, 400
+  offset: 66, 56
+  index: -1
+1_00013
+  rotate: false
+  xy: 700, 546
+  size: 171, 271
+  orig: 300, 400
+  offset: 66, 56
+  index: -1
+1_00014
+  rotate: false
+  xy: 873, 560
+  size: 156, 259
+  orig: 300, 400
+  offset: 73, 60
+  index: -1
+1_00015
+  rotate: false
+  xy: 521, 227
+  size: 156, 252
+  orig: 300, 400
+  offset: 73, 60
+  index: -1
+1_00016
+  rotate: true
+  xy: 175, 2
+  size: 156, 250
+  orig: 300, 400
+  offset: 73, 60
+  index: -1
+1_00017
+  rotate: true
+  xy: 427, 9
+  size: 156, 250
+  orig: 300, 400
+  offset: 73, 60
+  index: -1
+1_00018
+  rotate: false
+  xy: 679, 32
+  size: 156, 250
+  orig: 300, 400
+  offset: 73, 60
+  index: -1
+1_00019
+  rotate: false
+  xy: 679, 284
+  size: 156, 251
+  orig: 300, 400
+  offset: 73, 60
+  index: -1
+1_00020
+  rotate: false
+  xy: 837, 293
+  size: 150, 251
+  orig: 300, 400
+  offset: 76, 61
+  index: -1
+1_00021
+  rotate: false
+  xy: 837, 50
+  size: 150, 241
+  orig: 300, 400
+  offset: 76, 61
+  index: -1
